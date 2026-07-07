@@ -7,7 +7,7 @@ receipts — the shared enforcement engine behind the Vorion ecosystem and Agent
 - 🌐 **Product & API:** https://cognigate.dev
 - 📐 **BASIS governance standard:** https://basis.vorion.org
 - 🧩 **Reference gate (open source):** https://github.com/vorionsys/basis-gate
-- 📦 **npm:** [`@vorionsys/cognigate`](https://www.npmjs.com/package/@vorionsys/cognigate)
+- 📦 **npm:** [`@vorionsys/cognigate-sdk`](https://www.npmjs.com/package/@vorionsys/cognigate-sdk)
 
 ## What it does
 
